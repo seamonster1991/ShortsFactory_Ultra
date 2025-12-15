@@ -1,0 +1,25 @@
+# Core AI/ML Libraries
+google-generativeai>=0.3.0       # Google AI Studio (Gemini API)
+fal-client>=0.4.0                # Fal.ai for image/video generation
+google-cloud-texttospeech>=2.0.0 # GCP TTS for audio
+
+# Video Processing
+moviepy>=1.0.3
+Pillow>=10.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Desktop GUI
+PySide6>=6.6.0
+
+# YouTube Upload
+google-api-python-client>=2.100.0
+google-auth-oauthlib>=1.1.0
+google-auth-httplib2>=0.1.1
+
+# Utilities
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# Optional: Progress bars
+tqdm>=4.66.0

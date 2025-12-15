@@ -1,0 +1,21 @@
+[
+  {
+    "channel_id": "example_channel",
+    "persona": "친절한 가이드",
+    "tone": "친절함, 명확함",
+    "voice": "MALE",
+    "audience": "일반 대중",
+    "speed": "+0%",
+    "description": "쇼츠 팩토리 울트라의 예시 채널입니다.\n이 채널 설정을 참고하여 나만의 채널을 추가해보세요.",
+    "pitch": "+0Hz",
+    "image_prompt_conditions": "Bright, modern style, minimal design",
+    "title_font_size": 60,
+    "title_color": "#FFFFFF",
+    "title_border_color": "#000000",
+    "subtitle_font_size": 45,
+    "subtitle_color": "#FFFFFF",
+    "subtitle_bg_enabled": true,
+    "subtitle_bg_color": "#000000",
+    "subtitle_bg_opacity": 50
+  }
+]

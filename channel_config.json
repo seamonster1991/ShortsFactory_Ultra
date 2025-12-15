@@ -1,0 +1,30 @@
+{
+  "history_kr": {
+    "competitors": [],
+    "category": "history",
+    "search_keyword": "",
+    "min_subscribers": 1000000,
+    "min_views": 1000000,
+    "min_score": 3.0
+  },
+  "science_kr": {
+    "competitors": [],
+    "category": "science",
+    "search_keyword": "",
+    "min_subscribers": 1000000,
+    "min_views": 1000000,
+    "min_score": 2.0
+  },
+  "mystery_kr": {
+    "competitors": [],
+    "category": "mystery"
+  },
+  "health_kr": {
+    "competitors": [],
+    "category": "health",
+    "search_keyword": "",
+    "min_subscribers": 100000,
+    "min_views": 100000,
+    "min_score": 2.0
+  }
+}

@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+.env
+.venv
+venv/
+
+# Installer / Build
+dist/
+build/
+Output/
+*.spec
+
+# IDE
+.vscode/
+.idea/
+
+# Temp
+temp/
+tmp/
